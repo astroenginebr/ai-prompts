@@ -8,6 +8,10 @@ These prompts deliberately tell the agent to read the current contract before ch
 - [Full AI context](https://astroengine.com.br/docs/llms-full.txt)
 - [OpenAPI contract](https://astroengine.com.br/docs/openapi.json)
 
+## Prefer an agent connection? Use MCP
+
+If your AI tool supports remote MCP servers, connect it to `https://api.astroengine.com.br/mcp` instead of copying prompts. The agent signs in with OAuth, reads your Astro account, creates products, plans and prices, builds the checkout, requests publication (you approve it) and guides the app integration. Validated with Lovable and ChatGPT; see the [agent plugin](https://github.com/astroenginebr/astro-engine) and the [MCP guide](https://astroengine.com.br/docs/desenvolvedores/agentes-mcp/).
+
 ## Choose a prompt
 
 | Goal | Prompt |
