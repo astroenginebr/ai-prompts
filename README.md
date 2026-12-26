@@ -20,6 +20,7 @@ If your AI tool supports remote MCP servers, connect it to `https://api.astroeng
 | Embed checkout inside an app | [`prompts/shared/embedded-checkout.md`](prompts/shared/embedded-checkout.md) |
 | Accept Pix and cards when supported by the configured provider | [`prompts/shared/pix-and-card.md`](prompts/shared/pix-and-card.md) |
 | Add subscription lifecycle and access control | [`prompts/shared/subscriptions.md`](prompts/shared/subscriptions.md) |
+| Split sales with partners and co-producers | [`prompts/shared/payment-splits.md`](prompts/shared/payment-splits.md) |
 | Implement and validate webhooks | [`prompts/shared/webhooks.md`](prompts/shared/webhooks.md) |
 | Integrate through the developer API | [`prompts/shared/api-integration.md`](prompts/shared/api-integration.md) |
 
